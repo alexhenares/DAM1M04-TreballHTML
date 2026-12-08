@@ -1,0 +1,19 @@
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 80px;
+    letter-spacing: 8px;
+}
+
+.hero p {
+    font-size: 24px;
+    color: var(--secondary-text-color);
+}
