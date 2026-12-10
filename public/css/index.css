@@ -1,18 +1,19 @@
 
-
 .hero {
+    min-height: 85vh;
+    padding: 40px 8%;
+}
+
+.hero-content {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    min-height: 85vh;
-    padding: 50px 8%;
     gap: 40px;
+    margin-top: 25px;
 }
 
-
-
 .hero-text {
-    width: 50%;
+    flex: 1;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -48,10 +49,11 @@
     line-height: 1.6;
 }
 
-
-
 .hero-image {
-    width: 50%;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 8px;
 }
 
 .hero-image img {
@@ -59,15 +61,178 @@
     width: 100%;
     height: 550px;
     object-fit: cover;
+    animation: hero-zoom 6s ease-in-out infinite alternate;
+}
+
+.hero-toggle {
+    accent-color: #b91c1c;
+    cursor: pointer;
+}
+
+.hero-toggle + label {
+    font-size: 14px;
+    color: #bdbdbd;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.hero-toggle:checked ~ .hero-content .hero-image img,
+.hero-toggle:checked ~ .hero-content .sound-wave rect {
+    animation-play-state: paused;
+}
+
+.sound-wave {
+    width: 120px;
+    height: 50px;
+    fill: #b91c1c;
+}
+
+.sound-wave rect {
+    transform-box: fill-box;
+    transform-origin: bottom;
+    animation: sound 0.8s ease-in-out infinite alternate;
+}
+
+.sound-wave rect:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.sound-wave rect:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.sound-wave rect:nth-child(4) {
+    animation-delay: 0.1s;
+}
+
+.sound-wave rect:nth-child(5) {
+    animation-delay: 0.3s;
+}
+
+.sound-wave rect:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+@keyframes hero-zoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.06);
+    }
+}
+
+@keyframes sound {
+    from {
+        transform: scaleY(0.2);
+    }
+
+    to {
+        transform: scaleY(1);
+    }
+}
+
+.latest-release {
+    background-color: #171717;
+    padding: 70px 8%;
+}
+
+.latest-release h2,
+.news h2 {
+    font-size: 55px;
+    margin-bottom: 35px;
+    letter-spacing: 3px;
+}
+
+.release-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.release-content img {
+    width: 40%;
     border-radius: 8px;
 }
 
+.release-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.release-text h3 {
+    font-size: 60px;
+}
+
+.release-text p {
+    line-height: 1.7;
+}
+
+.new-single {
+    width: 100%;
+    border-top: 1px solid #444444;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.new-single h3 {
+    font-size: 40px;
+}
+
+.category {
+    color: #ff6262;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.news {
+    padding: 70px 8%;
+}
+
+.news-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+@supports (animation-timeline: view()) {
+
+    .scroll-animation {
+        animation: appear linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 100%;
+    }
+
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 @media (max-width: 768px) {
 
     .hero {
+        padding: 30px 5%;
+    }
+
+    .hero-content {
         flex-direction: column;
-        padding: 40px 5%;
         gap: 30px;
     }
 
@@ -95,5 +260,48 @@
 
     .hero-image img {
         height: 400px;
+    }
+
+    .latest-release,
+    .news {
+        padding: 40px 5%;
+    }
+
+    .latest-release h2,
+    .news h2 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .release-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .release-content img {
+        width: 100%;
+    }
+
+    .release-text,
+    .new-single {
+        align-items: center;
+        text-align: center;
+    }
+
+    .release-text h3 {
+        font-size: 40px;
+    }
+
+    .news-container {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-image img,
+    .sound-wave rect,
+    .scroll-animation {
+        animation: none;
     }
 }
