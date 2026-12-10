@@ -13,25 +13,76 @@
 <body>
 
     <header>
-        <a href="index.html">CRIS MJ</a>
+
+        <a href="index.html" class="logo">
+            CRIS<span>MJ</span>
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <label for="menu-toggle" class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="menu-text">Menú</span>
+        </label>
 
         <nav>
             <ul>
-                <li><a href="index.html">Inici</a></li>
-                <li><a href="musica.html">Música</a></li>
-                <li><a href="historia.html">Història</a></li>
-                <li><a href="concerts.html">Concerts</a></li>
-                <li><a href="contacte.html">Contacte</a></li>
+                <li>
+                    <a href="index.html" class="active" aria-current="page">Inici</a>
+                </li>
+
+                <li>
+                    <a href="musica.html">Música</a>
+                </li>
+
+                <li>
+                    <a href="historia.html">Història</a>
+                </li>
+
+                <li>
+                    <a href="concerts.html">Concerts</a>
+                </li>
+
+                <li>
+                    <a href="contacte.html">Contacte</a>
+                </li>
             </ul>
         </nav>
+
     </header>
 
     <main>
 
         <section class="hero">
-            <h1>CRIS MJ</h1>
-            <p>Del carrer al món.</p>
-            <a href="musica.html" class="button">Descobreix la música</a>
+
+            <div class="hero-text">
+
+                <p class="hero-category">
+                    MÚSICA URBANA · XILE
+                </p>
+
+                <h1>CRIS <span>MJ</span></h1>
+
+                <h2>Del carrer al món.</h2>
+
+                <p class="hero-description">
+                    Descobreix la música i l'univers de Cris MJ.
+                </p>
+
+                <a href="musica.html" class="button">
+                    Descobreix la música
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="img\foto crismj.png" alt="Retrat del cantant Cris MJ">
+
+            </div>
+
         </section>
 
     </main>
@@ -41,4 +92,5 @@
     </footer>
 
 </body>
+
 </html>
