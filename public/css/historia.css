@@ -143,9 +143,19 @@
     }
 }
 
-#animacions:checked ~ .timeline .any {
+
+
+.timeline .any {
     animation: destacar 2s infinite;
+    animation-play-state: paused;
 }
+
+#animacions:checked ~ .timeline .any {
+    animation-play-state: running;
+}
+
+
+
 
 .galeria {
     max-width: 1000px;
