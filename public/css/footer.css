@@ -1,0 +1,87 @@
+.footer {
+    background-color: #101010;
+    color: white;
+    padding: 25px 5%;
+    border-top: 1px solid #444444;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-socials a {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.footer-socials a:hover {
+    transform: scale(1.2);
+}
+
+.footer-socials .instagram:hover {
+    color: #e1306c;
+}
+
+.footer-socials .tiktok:hover {
+    color: #25f4ee;
+}
+
+.footer-socials .youtube:hover {
+    color: #ff0000;
+}
+
+.footer-socials .spotify:hover {
+    color: #1db954;
+}
+
+.footer-socials a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+.footer-copyright {
+    text-align: right;
+    font-size: 14px;
+    color: #b5b5b5;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+
+    .footer-copyright {
+        text-align: right;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-socials a {
+        transition: none;
+    }
+
+    .footer-socials a:hover {
+        transform: none;
+    }
+}

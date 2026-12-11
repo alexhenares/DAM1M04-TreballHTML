@@ -1,0 +1,240 @@
+.music-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 70px 8% 30px;
+    gap: 20px;
+}
+
+.music-intro h1 {
+    font-size: 90px;
+    letter-spacing: 5px;
+}
+
+.music-intro p {
+    color: #bdbdbd;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.music-intro p:first-child {
+    color: #ff6262;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.discography {
+    padding: 30px 8% 70px;
+}
+
+.music-filter {
+    border: none;
+    min-width: 0;
+}
+
+.music-filter legend {
+    text-align: center;
+    color: #bdbdbd;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.music-filter input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.music-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.music-tabs label {
+    background-color: #171717;
+    color: #ffffff;
+    padding: 15px 35px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s,
+                transform 0.3s;
+}
+
+.music-tabs label:hover {
+    background-color: #991b1b;
+    transform: translateY(-3px);
+}
+
+#albums:checked ~ .music-tabs label[for="albums"],
+#singles:checked ~ .music-tabs label[for="singles"] {
+    background-color: #b91c1c;
+}
+
+#albums:focus-visible ~ .music-tabs label[for="albums"],
+#singles:focus-visible ~ .music-tabs label[for="singles"] {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+.music-container {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+#albums:checked ~ .albums,
+#singles:checked ~ .singles {
+    display: flex;
+    animation: music-appear 0.5s ease;
+}
+
+.music-container .card {
+    flex: 1 1 240px;
+    min-width: 0;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+}
+
+.music-container .card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.music-container .card-content {
+    flex: 1;
+}
+
+.music-container .card-content a {
+    margin-top: auto;
+}
+
+.music-year {
+    color: #ff6262;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.music-player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    background-color: #171717;
+    padding: 60px 8%;
+}
+
+.music-player h2 {
+    font-size: 55px;
+    letter-spacing: 3px;
+}
+
+.music-player p {
+    color: #bdbdbd;
+    line-height: 1.6;
+}
+
+.music-player iframe {
+    width: 100%;
+    max-width: 800px;
+    border: none;
+    border-radius: 12px;
+}
+
+@keyframes music-appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .music-intro {
+        padding: 40px 5% 20px;
+    }
+
+    .music-intro h1 {
+        font-size: 55px;
+        letter-spacing: 2px;
+    }
+
+    .music-intro p {
+        font-size: 16px;
+    }
+
+    .discography {
+        padding: 25px 5% 40px;
+    }
+
+    .music-tabs {
+        gap: 10px;
+    }
+
+    .music-tabs label {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .music-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .music-container .card {
+        flex: auto;
+        width: 100%;
+    }
+
+    .music-player {
+        padding: 40px 5%;
+    }
+
+    .music-player h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .music-intro h1 {
+        font-size: 42px;
+    }
+
+    .music-tabs label {
+        padding: 12px 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #albums:checked ~ .albums,
+    #singles:checked ~ .singles {
+        animation: none;
+    }
+
+    .music-tabs label {
+        transition: none;
+    }
+
+    .music-tabs label:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,277 @@
+
+.contacte {
+    background-color: #0b0b0b;
+    color: white;
+}
+
+.contacte-hero {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.contacte-hero span {
+    color: #ef4444;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contacte-hero h1 {
+    font-size: 55px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+}
+
+.contacte-hero p {
+    color: #b5b5b5;
+    font-size: 18px;
+}
+
+.contacte-contingut {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px 70px;
+}
+
+.contacte-info,
+.contacte-formulari {
+    flex: 1;
+    min-width: 0;
+    background-color: #171717;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.contacte h2 {
+    color: #ef4444;
+    font-size: 23px;
+    margin: 0 0 30px;
+}
+
+.dada-contacte {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.dada-contacte i {
+    color: #ef4444;
+    font-size: 24px;
+    width: 30px;
+    text-align: center;
+}
+
+.dada-contacte div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.dada-contacte h3 {
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+.dada-contacte p,
+.dada-contacte a {
+    color: #b5b5b5;
+    font-size: 15px;
+    text-decoration: none;
+    margin: 0;
+    transition: color 0.3s;
+}
+
+.dada-contacte a:hover {
+    color: #ef4444;
+}
+
+.avis-contacte,
+.avis-formulari {
+    color: #b5b5b5;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.mapa {
+    margin-top: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #333333;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    display: block;
+}
+
+.contacte-formulari form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.camp {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.camp label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.camp input,
+.camp select,
+.camp textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #101010;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 7px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.camp input::placeholder,
+.camp textarea::placeholder {
+    color: #999999;
+}
+
+.camp textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.camp select {
+    cursor: pointer;
+    min-height: 48px;
+}
+
+.camp select option {
+    background-color: #171717;
+    color: white;
+}
+
+.camp input:valid,
+.camp textarea:valid,
+.camp select:valid {
+    border-color: #22c55e;
+}
+
+.camp input:invalid:not(:placeholder-shown),
+.camp textarea:invalid:not(:placeholder-shown),
+.camp select:invalid {
+    border-color: #ef4444;
+}
+
+.camp input:focus,
+.camp select:focus,
+.camp textarea:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.25);
+}
+
+.boto-enviar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 48px;
+    padding: 15px;
+    background-color: #b91c1c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.boto-enviar:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+.boto-enviar:focus-visible,
+.dada-contacte a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+.avis-formulari {
+    text-align: center;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .contacte-hero h1 {
+        font-size: 40px;
+    }
+
+    .contacte-contingut {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contacte-info,
+    .contacte-formulari {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .mapa iframe {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contacte-hero h1 {
+        font-size: 32px;
+    }
+
+    .contacte h2 {
+        font-size: 20px;
+    }
+
+    .contacte-info,
+    .contacte-formulari {
+        padding: 18px;
+    }
+
+    .dada-contacte {
+        gap: 12px;
+    }
+
+    .mapa iframe {
+        height: 220px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .camp input,
+    .camp select,
+    .camp textarea,
+    .boto-enviar,
+    .dada-contacte a {
+        transition: none;
+    }
+
+    .boto-enviar:hover {
+        transform: none;
+    }
+}
