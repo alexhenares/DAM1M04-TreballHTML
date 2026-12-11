@@ -1,0 +1,301 @@
+
+.concerts {
+    background-color: #0b0b0b;
+    color: white;
+}
+
+.concerts-hero {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.concerts-hero span {
+    color: #ef4444;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.concerts-hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+    letter-spacing: 3px;
+}
+
+.concerts-hero p {
+    color: #b5b5b5;
+    font-size: 18px;
+}
+
+.concerts-hero .avis-concerts {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.agenda {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 20px 50px;
+    text-align: center;
+}
+
+.agenda input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.agenda label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 25px;
+    margin: 5px;
+    background-color: #171717;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.agenda label:hover {
+    background-color: #333333;
+    transform: translateY(-2px);
+}
+
+.agenda input:checked + label {
+    background-color: #b91c1c;
+    border-color: #b91c1c;
+}
+
+.agenda input:focus-visible + label {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+.llista-concerts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.concert {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background-color: #171717;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.concert:hover {
+    border-color: #b91c1c;
+    transform: translateY(-3px);
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 90px;
+    padding-right: 25px;
+    border-right: 1px solid #333333;
+}
+
+.dia {
+    font-size: 42px;
+    font-weight: bold;
+    color: #ef4444;
+}
+
+.mes {
+    font-size: 13px;
+    color: #b5b5b5;
+}
+
+.concert-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.concert-info h2 {
+    font-size: 24px;
+    margin: 0 0 8px;
+}
+
+.concert-info p {
+    color: #b5b5b5;
+    margin: 0 0 10px;
+}
+
+.estat {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.disponible .estat {
+    color: #86efac;
+}
+
+.esgotat .estat {
+    color: #f87171;
+}
+
+.esgotat {
+    border-left: 4px solid #b91c1c;
+}
+
+.boto-entrades,
+.boto-esgotat {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 100px;
+    padding: 0 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.boto-entrades {
+    background-color: #b91c1c;
+    color: white;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.boto-entrades:hover {
+    background-color: #dc2626;
+    transform: scale(1.05);
+}
+
+.boto-esgotat {
+    background-color: #292929;
+    color: #aaaaaa;
+    cursor: not-allowed;
+}
+
+.boto-entrades:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+#proxims:checked ~ .llista-concerts .passat {
+    display: none;
+}
+
+#esgotats:checked ~ .llista-concerts .disponible {
+    display: none;
+}
+
+.info-entrades {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px 70px;
+    text-align: center;
+}
+
+.info-entrades h2 {
+    color: #ef4444;
+    font-size: 26px;
+}
+
+.info-entrades p {
+    color: #b5b5b5;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.info-entrades a {
+    color: #ef4444;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.info-entrades a:hover {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .concerts-hero h1 {
+        font-size: 40px;
+    }
+
+    .concert {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .concert-info h2 {
+        font-size: 21px;
+    }
+
+    .data {
+        min-width: 65px;
+        padding-right: 15px;
+    }
+
+    .dia {
+        font-size: 35px;
+    }
+
+    .boto-entrades,
+    .boto-esgotat {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .concerts-hero h1 {
+        font-size: 32px;
+    }
+
+    .agenda label {
+        padding: 0 14px;
+        margin: 3px;
+        font-size: 14px;
+    }
+
+    .concert {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .concert-info h2 {
+        font-size: 18px;
+    }
+
+    .concert-info p {
+        font-size: 14px;
+    }
+
+    .mes {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .concert,
+    .agenda label,
+    .boto-entrades,
+    .info-entrades a {
+        transition: none;
+    }
+
+    .concert:hover,
+    .agenda label:hover,
+    .boto-entrades:hover {
+        transform: none;
+    }
+}
