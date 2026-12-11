@@ -1,10 +1,4 @@
-:root {
-    --background-color: #090909;
-    --secondary-color: #171717;
-    --primary-color: #b91c1c;
-    --text-color: #ffffff;
-    --secondary-text-color: #bdbdbd;
-}
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap');
 
 * {
     margin: 0;
@@ -13,12 +7,15 @@
 }
 
 body {
-    background-color: var(--background-color);
-    color: var(--text-color);
-    font-family: Arial, sans-serif;
+    background-color: #090909;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+}
+h1, h2, h3 {
+    font-family: 'Bebas Neue', sans-serif;
 }
 
 main {
@@ -40,8 +37,8 @@ img {
 
 .button {
     display: inline-block;
-    background-color: var(--primary-color);
-    color: var(--text-color);
+    background-color: #b91c1c;
+    color: #ffffff;
     padding: 15px 25px;
     border-radius: 5px;
     transition: background-color 0.3s;
@@ -264,4 +261,10 @@ header nav a:hover,header nav a.active {
     .card:hover img {
         transform: none;
     }
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #ff6262;
+    outline-offset: 3px;
 }
